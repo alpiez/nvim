@@ -6,6 +6,7 @@ vim.opt.expandtab = true
 vim.opt.wrap = false
 
 -- [[ yoink from kickstart.nvim ]]
+vim.o.number = true
 vim.o.relativenumber = true
 vim.o.mouse = "a"
 -- vim.o.showmode = false
