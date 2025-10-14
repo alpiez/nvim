@@ -101,7 +101,7 @@ return {
       -- See `:help lspconfig-all` for a list of all the pre-configured LSPs
       clangd = {},
       pyright = {},
-      -- ts_ls = {},
+      ts_ls = {},
       lua_ls = {
         -- cmd = { ... },
         -- filetypes = { ... },

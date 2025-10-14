@@ -18,6 +18,8 @@ return { -- Highlight, edit, and navigate code
       "vimdoc",
       "python",
       "dart",
+      "javascript",
+      "typescript",
     },
     -- Autoinstall languages that are not installed
     auto_install = true,
