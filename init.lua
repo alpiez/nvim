@@ -1,5 +1,5 @@
-require("config")
-require("config.lazy")
+require("vim._core.ui2").enable({})
+-- require("config")
 require("config.options")
 require("config.keymaps")
-require("config.autocmds")
+require("config.lazy")
